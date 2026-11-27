@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget Planner</title>
+<meta name="description" content="Hearth & Ledger is a household budget planner: track income and spending, plan the month with the 50/30/20 split, and save toward goals. Your numbers stay in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text"><strong>Hearth &amp; Ledger</strong><em>household budget planner</em></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Planner</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/guide" data-nav="guide">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Hearth &amp; Ledger</strong> — a planner for the money a household actually lives on.
+    Everything you type is saved only in this browser (localStorage); nothing is sent anywhere.
+    The figures you see on first visit belong to an example household, the Alvarez family, so you can
+    see the planner working before you enter your own numbers.</p>
+    <p class="footer-links">
+      <a href="#/guide">How the 50/30/20 split works</a> ·
+      <a href="#/planner">Plan this month</a> ·
+      <a href="#/goals">Savings goals</a> ·
+      <button type="button" class="linklike" data-action="reset-example">Restore the example household</button>
+    </p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
